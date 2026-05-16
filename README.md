@@ -1,5 +1,7 @@
 # Agent Exam War Room
 
+当前版本：v0.5.25
+
 一个面向考研学习场景的多 Agent 智能学习系统。它把教材、笔记、真题、错题和复盘记录串成一个持续更新的学习闭环，帮助用户知道今天该学什么、为什么学、做哪些题、哪些知识点最危险。
 
 ## 项目背景
@@ -49,15 +51,19 @@ Agent Exam War Room 的目标是验证：大模型不只是回答问题，还可
 - Frontend：Streamlit 或 Next.js
 - Data Sources：PDF 教材、学习笔记、真题、错题记录
 
-## MVP 功能规划
+## MVP 功能进度
 
+- [x] 建立 FastAPI 后端入口
+- [x] 定义六个核心 Agent 角色
+- [x] 提供 v0.5.25 版本信息与健康检查接口
+- [x] 提供基于薄弱点的每日计划 API
+- [x] 提供专项练习生成 API
+- [x] 提供复盘反馈与掌握度变化模拟 API
 - [ ] 上传 PDF 教材或学习资料
 - [ ] 自动切分知识点并建立向量索引
 - [ ] 基于知识库进行语义问答
 - [ ] 构建章节级知识图谱
-- [ ] 根据薄弱点生成专项练习
-- [ ] 保存错题记录并更新掌握度
-- [ ] 生成今日学习计划和复盘建议
+- [ ] 保存错题记录并更新真实掌握度
 - [ ] 提供 Web 演示页面
 
 ## 项目结构
@@ -71,15 +77,17 @@ agent-exam-war-room/
 ├── data/
 │   └── sample_notes.md  # 示例学习资料
 ├── docs/
-│   └── workflow.md      # Agent 工作流说明
-├── frontend/            # Web UI 预留目录
+│   ├── workflow.md      # Agent 工作流说明
+│   └── release-v0.5.25.md
+├── CHANGELOG.md
+├── VERSION
 ├── requirements.txt
 └── README.md
 ```
 
 ## 当前进度
 
-当前仓库先开放项目说明、核心架构和最小代码骨架。后续会持续补充：
+当前仓库已经发布 v0.5.25 原型版本，包含项目说明、核心架构、FastAPI 后端入口、Agent 角色定义、基于薄弱点的计划/练习/复盘接口和示例学习资料。后续会持续补充：
 
 1. LangGraph Agent 编排代码
 2. ChromaDB 检索流程
