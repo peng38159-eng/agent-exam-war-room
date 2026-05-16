@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Data / local indexes
+.chroma/
+*.sqlite3
+*.db
+uploads/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
